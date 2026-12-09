@@ -152,7 +152,7 @@
       <City>Petrified Forest</City>
       <State>AZ</State>
       <Zip>86028</Zip>
-    </Address>
+    <!-- ERROR 4: Address has no closing tag -->
   </NationalPark>
 
 </NationalPark>
