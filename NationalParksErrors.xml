@@ -93,18 +93,6 @@
     </Address>
   </NationalPark>
 
-  <NationalPark>
-    <Name>Grand Teton</Name>
-    <Phone>307-739-3399</Phone>
-    <Address NearestAirport="Jackson Hole">
-      <Number>103</Number>
-      <Street>Headquarters Loop</Street>
-      <City>Moose</City>
-      <State>WY</State>
-      <Zip>83012</Zip>
-    </Address>
-  </NationalPark>
-
   <NationalPark Rating="4.6">
     <Name>Joshua Tree</Name>
     <Phone>760-367-5500</Phone>
